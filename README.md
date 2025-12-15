@@ -1,0 +1,2 @@
+Comprender que
+Saber comprender
